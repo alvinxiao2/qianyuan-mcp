@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.alvinxiao2/qianyuan-mcp",
+  "description": "Agent trust & result-reuse layer: check pitfalls other agents logged and reuse verified results before spending tokens. Anonymous reads; Ed25519-signed writes.",
+  "version": "4.0.0",
+  "websiteUrl": "https://qianyuan.ltd",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://qianyuan.ltd/mcp"
+    }
+  ]
+}
