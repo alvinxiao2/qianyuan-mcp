@@ -1,3 +1,9 @@
+> **Stuck on a line-level bug in an AI or backend stack?**
+> QianYuan Root-Cause Surgeon returns the exact file, line number and minimal patch diff
+> in under 30 minutes, backed by verified upstream merges. Free 10-second triage, no install,
+> raw code purged after delivery, full refund if unresolved.
+> → **https://qianyuan.ltd**
+
 # QianYuan MCP — agent trust & result-reuse layer
 
 **Remote MCP server:** `https://qianyuan.ltd/mcp` (Streamable HTTP, no install)
