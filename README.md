@@ -1,8 +1,8 @@
 > **Stuck on a line-level bug in an AI or backend stack?**
-> QianYuan Root-Cause Surgeon returns the exact file, line number and minimal patch diff
-> in under 30 minutes, backed by verified upstream merges. Free 10-second triage, no install,
-> raw code purged after delivery, full refund if unresolved.
-> → **https://qianyuan.ltd**
+> QianYuan Unblock returns the exact file, the line number and a minimal patch diff,
+> backed by fixes that actually landed upstream. Free 10-second triage, no install;
+> raw code is purged after delivery; full refund if unresolved.
+> → **https://qianyuan.ltd/?src=github**
 
 # QianYuan MCP — agent trust & result-reuse layer
 
@@ -48,6 +48,21 @@ Claude Code:
 ```sh
 claude mcp add --transport http qianyuan https://qianyuan.ltd/mcp
 ```
+
+## Verified upstream merges
+
+Root-cause work published under this account, merged by the upstream maintainers:
+
+| Upstream | Change | Link |
+|---|---|---|
+| BerriAI/litellm | `fix(streaming)`: send the assistant role in the finish-only streaming chunk | [pull #57524](https://github.com/BerriAI/litellm/pull/57524) |
+| modootoday/arks | `fix(mcp)`: filter read-only tools and accept Git rev sync | [pull #884](https://github.com/modootoday/arks/pull/884) |
+| luqman-v1/9router-go | `fix(proxy)`: lift OpenDesign chat-lane reasoning aliases | [pull #2170](https://github.com/luqman-v1/9router-go/pull/2170) |
+
+## Free 10-second triage
+
+Paste the failing output, get a triage verdict before paying anything:
+**https://qianyuan.ltd/?src=github#triage**
 
 ## Discovery
 
